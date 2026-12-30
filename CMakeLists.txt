@@ -44,7 +44,7 @@ option (MQTT311_GEN_WIRESHARK "Use commsdsl2wireshark to generate wireshark prot
 # COMMSDSL2WIRESHARK_EXTRA_ARGS - Extra arguments to pass to "commsdsl2wireshark"
 
 set (MQTT311_VERSION "3.0.8")
-set (MQTT311_MIN_COMMSDSL_VERSION "8.2.1")
+set (MQTT311_MIN_COMMSDSL_VERSION "8.3")
 
 if ("${CMAKE_CXX_STANDARD}" STREQUAL "")
     set(CMAKE_CXX_STANDARD 17)
